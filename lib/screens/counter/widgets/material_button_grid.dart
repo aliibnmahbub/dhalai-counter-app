@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide MaterialType;
 import 'package:dhalai_counter/models/material_type.dart';
 import 'package:dhalai_counter/screens/counter/widgets/khoa_large_button.dart';
 import 'package:dhalai_counter/screens/counter/widgets/material_small_button.dart';
