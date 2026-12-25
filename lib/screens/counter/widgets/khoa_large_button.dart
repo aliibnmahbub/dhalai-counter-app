@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide MaterialType;
 import 'package:dhalai_counter/core/constants/app_strings.dart';
 import 'package:dhalai_counter/models/material_type.dart';
 
